@@ -1,0 +1,35 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = SimplCommerce.Module.PaymentCashfree
+build_property.RootNamespace = SimplCommerce.Module.PaymentCashfree
+build_property.ProjectDir = /Users/antoniodellaluce/Desktop/C# Modules/Hands-On Enterprise project/SimplCommerce_BASE/src/Modules/SimplCommerce.Module.PaymentCashfree/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/antoniodellaluce/Desktop/C# Modules/Hands-On Enterprise project/SimplCommerce_BASE/src/Modules/SimplCommerce.Module.PaymentCashfree
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/antoniodellaluce/Desktop/C\# Modules/Hands-On Enterprise project/SimplCommerce_BASE/src/Modules/SimplCommerce.Module.PaymentCashfree/Areas/PaymentCashfree/Views/Shared/Components/CashfreeLanding/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUGF5bWVudENhc2hmcmVlL1ZpZXdzL1NoYXJlZC9Db21wb25lbnRzL0Nhc2hmcmVlTGFuZGluZy9EZWZhdWx0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/antoniodellaluce/Desktop/C\# Modules/Hands-On Enterprise project/SimplCommerce_BASE/src/Modules/SimplCommerce.Module.PaymentCashfree/Areas/PaymentCashfree/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUGF5bWVudENhc2hmcmVlL1ZpZXdzL19WaWV3SW1wb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/antoniodellaluce/Desktop/C\# Modules/Hands-On Enterprise project/SimplCommerce_BASE/src/Modules/SimplCommerce.Module.PaymentCashfree/Areas/PaymentCashfree/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvUGF5bWVudENhc2hmcmVlL1ZpZXdzL19WaWV3U3RhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
